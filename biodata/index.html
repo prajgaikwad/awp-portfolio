@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prajwal Gaikwad - Biodata</title>
+  <style>
+    :root{
+      --accent:#0f766e;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f3f4f6;
+      --glass: rgba(255,255,255,0.6);
+      --max-width:900px;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{background:linear-gradient(180deg, #eef2f7 0%, var(--bg) 100%);margin:24px;color:#111827}
+    .container{max-width:var(--max-width);margin:0 auto;background:var(--card);border-radius:var(--radius);box-shadow:0 10px 30px rgba(15,23,42,0.08);overflow:hidden;display:grid;grid-template-columns:280px 1fr}
+
+    /* Sidebar */
+    .sidebar{background:linear-gradient(180deg,var(--glass),rgba(255,255,255,0.4));padding:28px}
+    .photo{width:120px;height:120px;border-radius:50%;overflow:hidden;border:4px solid rgba(15,118,110,0.12);margin:0 auto 18px;display:block}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    h1{name-display;margin:6px 0 2px;font-size:20px;text-align:center}
+    .sub{color:var(--muted);text-align:center;font-size:13px;margin-bottom:14px}
+    .contact{font-size:14px;color:#111827}
+    .contact p{margin:8px 0;color:var(--muted);font-size:13px}
+    .tag{display:inline-block;background:rgba(15,118,110,0.08);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600;font-size:12px;margin:6px 4px 0}
+    .section-title{font-size:13px;color:var(--muted);margin:18px 0 8px;letter-spacing:0.6px}
+    .skill{background:#f8fafb;border-radius:8px;padding:8px;margin:6px 0;font-size:13px}
+
+    /* Main */
+    .main{padding:28px}
+    .headline{display:flex;justify-content:space-between;align-items:flex-start}
+    .headline .role{font-size:18px;color:#0f172a;font-weight:700}
+    .print-btn{background:var(--accent);color:white;padding:8px 12px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+    .about{margin:14px 0 20px;color:#374151;line-height:1.5}
+
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{background:#ffffff;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .card h3{margin:0 0 8px;font-size:15px}
+    .edu-item,.exp-item,.proj-item{margin-bottom:10px}
+    .muted{color:var(--muted);font-size:13px}
+    .list{padding-left:18px;margin:8px 0}
+
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr}
+      .sidebar{display:flex;gap:16px;align-items:center}
+      .photo{width:88px;height:88px}
+      .grid{grid-template-columns:1fr}
+    }
+
+    /* Print friendly */
+    @media print{
+      body{background:white}
+      .print-btn{display:none}
+      .container{box-shadow:none;border-radius:0}
+    }
+  </style>
+</head>
+<body>
+  <div style="max-width:var(--max-width);margin:10px auto 18px;text-align:right">
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="container" role="main">
+    <aside class="sidebar">
+      <div style="text-align:center">
+        <div class="photo" aria-hidden="true">
+          <!-- Replace src with your photo -->
+          <img src="profile.jpeg" alt="Prajwal Gaikwad">
+        </div>
+        <h1 class="name">Prajwal Gaikwad</h1>
+        <div class="sub">Second Year B.Tech — Computer Science (Division C)</div>
+        <div class="tag">Pimpri Chinchwad University</div>
+      </div>
+
+      <div style="margin-top:18px">
+        <div class="section-title">Contact</div>
+        <div class="contact">
+          <p>Email: <strong>prajwalgaikwad@gmail.com.com</strong></p>
+          <p>Phone: <strong>+91-7666807487</strong></p>
+          <p>Location: <strong>Akola, Maharashtra</strong></p>
+        </div>
+
+        <div class="section-title">Summary</div>
+        <div class="muted">Enthusiastic Computer Science student focused on machine learning, data science, and full-stack web development. Experienced with Java, Python, Flask and building project-driven applications.</div>
+
+        <div class="section-title">Skills</div>
+        <div class="skill">Java (OOP, JDBC, Multithreading)</div>
+        <div class="skill">Python, Flask, REST APIs</div>
+        <div class="skill">HTML, CSS, JavaScript</div>
+        <div class="skill">SQL (SQLite)</div>
+        <div class="skill">Machine Learning & Data Science (intro)</div>
+
+        <div class="section-title">Tech Stack & Tools</div>
+        <div class="muted">Git • Netlify • Maven • Docker (basics) • JBoss / JavaEE</div>
+      </div>
+    </aside>
+
+    <section class="main">
+      <div class="headline">
+        <div>
+          <div class="role">Prajwal Gaikwad</div>
+          <div class="muted">B.Tech — Computer Science | Second Year</div>
+        </div>
+        <div style="text-align:right">
+          <div class="muted">Date: <strong><!-- script will insert date --> </strong></div>
+        </div>
+      </div>
+
+      <p class="about">Objective: To secure internship opportunities where I can apply my knowledge of software engineering, web development, and data science to build useful products and learn industry best practices.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Education</h3>
+          <div class="edu-item">
+            <strong>B.Tech — Computer Science</strong>
+            <div class="muted">Pimpri Chinchwad University — Present (Second Year, Division C)</div>
+            <div class="muted">Previous: Schooling in Akola</div>
+          </div>
+
+          <h3 style="margin-top:12px">Certifications & Courses</h3>
+          <ul class="list muted">
+            <li>Intro to Machine Learning & Data Science (ongoing)</li>
+            <li>Red Hat Application Development I — MOOC (report prepared)</li>
+          </ul>
+
+          <h3 style="margin-top:12px">Achievements</h3>
+          <ul class="list muted">
+            <li>Built Java-based Smart Traffic Light System (simulation with GUI)</li>
+            <li>Created 'Play Gen' — Spotify playlist generator (Flask + Spotify API)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Projects</h3>
+          <div class="proj-item">
+            <strong>Play Gen — Playlist Generator</strong>
+            <div class="muted">Python, Flask, Spotify Web API, Hosted on Netlify (frontend)</div>
+            <div class="muted">Takes a song as input and returns a similar playlist. (Ongoing)</div>
+          </div>
+
+          <div class="proj-item">
+            <strong>Smart Traffic Light System</strong>
+            <div class="muted">Java, Swing — Simulates adaptive traffic signals with animation and vehicle detection logic.</div>
+          </div>
+
+          <div class="proj-item">
+            <strong>Personal Finance Manager (Planned)</strong>
+            <div class="muted">Java + SQLite — Design for storing transactions and running financial analyses.</div>
+          </div>
+
+          <h3 style="margin-top:12px">Work / Lab Experience</h3>
+          <div class="exp-item muted">JavaEE lab: Exposed and tested REST services for a To-Do List app using Maven and JBoss Dev Studio.</div>
+        </div>
+
+        <div class="card">
+          <h3>Extra-curricular</h3>
+          <ul class="list muted">
+            <li>Active project builder — focus on web apps and small-scale backend systems.</li>
+            <li>Prepared university-style reports and lab documents with code snippets and diagrams.</li>
+          </ul>
+
+          <h3 style="margin-top:12px">Interests</h3>
+          <div class="muted">Machine Learning, Cybersecurity, Web Development, Open Source.</div>
+        </div>
+
+        <div class="card">
+          <h3>References</h3>
+          <div class="muted">Available on request.</div>
+
+          <h3 style="margin-top:12px">Links</h3>
+          <div class="muted">GitHub: <a href="#">github.com/prajgaikwad</a> </a></div>
+        </div>
+      </div>
+
+      
+    </section>
+  </div>
+
+  <script>
+    // insert today's date in readable format
+    (function(){
+      const el = document.querySelector('.headline .muted strong');
+      if(el){
+        const d = new Date();
+        const opts = { year:'numeric', month:'long', day:'numeric' };
+        el.textContent = d.toLocaleDateString('en-GB', opts);
+      }
+    })();
+  </script>
+</body>
+</html>
